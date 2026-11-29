@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Kairos Sports</title>
+<style>
+  :root { --bg:#0E0F12; --card:#16181D; --text:#E8E9ED; --muted:#9BA1AC; --accent:#FF6B35; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:32px 20px 80px; background:var(--bg); color:var(--text);
+         font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  main { max-width:760px; margin:0 auto; }
+  h1 { font-size:30px; margin:0 0 6px; letter-spacing:-0.02em; }
+  h2 { font-size:20px; margin:38px 0 10px; color:var(--accent); letter-spacing:-0.01em; }
+  h3 { font-size:16px; margin:22px 0 6px; }
+  .meta { color:var(--muted); font-size:14px; margin-bottom:28px; }
+  table { width:100%; border-collapse:collapse; margin:14px 0; font-size:14.5px; }
+  th,td { text-align:left; padding:10px 12px; border-bottom:1px solid #262A31; vertical-align:top; }
+  th { color:var(--muted); font-weight:600; }
+  .card { background:var(--card); border:1px solid #262A31; border-radius:12px; padding:16px 20px; margin:18px 0; }
+  a { color:var(--accent); }
+  code { background:#1C1F25; padding:2px 6px; border-radius:4px; font-size:14px; }
+  ul { padding-left:22px; }
+  li { margin:5px 0; }
+  footer { margin-top:52px; padding-top:20px; border-top:1px solid #262A31; color:var(--muted); font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Privacy Policy</h1>
+<p class="meta">Kairos Sports · Effective 13 August 2026</p>
+
+<p>Kairos Sports is a basketball training app. This policy explains what the app collects,
+where it goes, and what stays on your phone. It is written to be specific rather than vague —
+if something leaves your device, it is named below.</p>
+
+<h2>The short version</h2>
+<div class="card">
+<ul>
+  <li><strong>Your practice videos never leave your phone.</strong> Recorded clips and thumbnails are stored only in the app's local storage.</li>
+  <li><strong>Voice logging is processed on-device.</strong> Audio is never uploaded.</li>
+  <li><strong>Still images you submit for AI form analysis are sent to OpenAI</strong> for processing. This is the one case where an image of you leaves the device, and it only happens when you explicitly request an analysis.</li>
+  <li><strong>We do not sell your data, and we do not use it for advertising.</strong></li>
+  <li><strong>You can delete everything</strong> from Settings → Delete Account.</li>
+</ul>
+</div>
+
+<h2>What stays only on your device</h2>
+<table>
+  <tr><th>Data</th><th>Where it lives</th></tr>
+  <tr><td>Recorded shot videos and thumbnails</td><td>App's local Documents storage. Never uploaded.</td></tr>
+  <tr><td>Voice commands ("bucket" / "miss")</td><td>Processed with Apple's on-device speech recognition. Audio is never transmitted or stored.</td></tr>
+  <tr><td>Camera frames during live tracking</td><td>Analyzed in memory, frame by frame, then discarded. Not recorded or transmitted.</td></tr>
+  <tr><td>Your local training history cache</td><td>App storage, so the app works offline.</td></tr>
+  <tr><td>Backend session token</td><td>iOS Keychain.</td></tr>
+</table>
+
+<h2>What is sent to our server</h2>
+<p>Our backend runs on Cloudflare Workers with Cloudflare KV storage. When you are signed in, the following is stored under an identifier derived from your Apple account:</p>
+<table>
+  <tr><th>Data</th><th>Why</th></tr>
+  <tr><td>Apple account identifier, display name, role, friend code</td><td>To identify your account and let teammates find you.</td></tr>
+  <tr><td>Level, XP, streak, total shots made and attempted</td><td>Progress tracking, leaderboards, challenges.</td></tr>
+  <tr><td>Shot sessions (counts, results, angles, zones, timestamps)</td><td>Analytics, history, and coach dashboards.</td></tr>
+  <tr><td>Team membership, rosters, invite codes</td><td>Group features.</td></tr>
+  <tr><td>Team chat messages</td><td>Delivered to your team. Capped at the most recent 100 messages per group.</td></tr>
+  <tr><td>Assignments and completions</td><td>So a coach can see assigned work was done.</td></tr>
+  <tr><td>Challenges you create or join</td><td>Head-to-head scoring. Automatically expires.</td></tr>
+  <tr><td>AI coach context (strengths, weaknesses, recurring issues, goals, recent progress)</td><td>So the AI coach remembers your situation between conversations.</td></tr>
+</table>
+
+<h3>Guest mode</h3>
+<p>If you use the app without signing in, a temporary guest identifier is generated for that
+session. Guest data is not tied to any account, expires automatically after seven days, and is
+not restored on a later launch.</p>
+
+<h2>Third-party processing</h2>
+
+<h3>OpenAI</h3>
+<p>The app's AI features send data to OpenAI for processing:</p>
+<ul>
+  <li><strong>AI coaching and chat</strong> — your shooting statistics, level, and the AI coach context described above.</li>
+  <li><strong>AI form analysis</strong> — a still image you choose to submit, plus a text prompt. This is the only feature that transmits an image of you off the device, and it runs only when you request an analysis.</li>
+  <li><strong>Training plan generation</strong> — your recent session statistics and stated goals.</li>
+</ul>
+<p>OpenAI processes this data under its own terms. See
+<a href="https://openai.com/policies/privacy-policy" rel="noopener">OpenAI's privacy policy</a>.</p>
+
+<h3>Apple</h3>
+<p>Sign in with Apple authenticates you. Apple provides a stable identifier and, on first sign-in
+only, optionally your name. Apple's App Attest service verifies that requests come from a genuine
+copy of the app. Apple's on-device speech recognition powers voice logging.</p>
+
+<h3>Cloudflare</h3>
+<p>Our backend and its storage are hosted on Cloudflare. Cloudflare processes network requests as
+our infrastructure provider.</p>
+
+<h2>What we do not do</h2>
+<ul>
+  <li>We do not sell or rent your data.</li>
+  <li>We do not use your data for advertising, and the app contains no ad networks.</li>
+  <li>We do not use third-party analytics or tracking SDKs.</li>
+  <li>We do not track you across other companies' apps or websites.</li>
+  <li>We do not upload your practice videos.</li>
+</ul>
+
+<h2>Permissions the app asks for</h2>
+<table>
+  <tr><th>Permission</th><th>Used for</th></tr>
+  <tr><td>Camera</td><td>Live shot tracking and recording clips you choose to keep.</td></tr>
+  <tr><td>Microphone</td><td>Hands-free voice logging of makes and misses.</td></tr>
+  <tr><td>Speech recognition</td><td>Recognizing "bucket" and "miss" on-device.</td></tr>
+  <tr><td>Photo library</td><td>Only if you choose to upload a drill video.</td></tr>
+  <tr><td>Notifications</td><td>Streak reminders and assignment nudges. Scheduled locally on your device.</td></tr>
+</table>
+<p>Every permission is optional. Declining one disables that feature and nothing else.</p>
+
+<h2>Children and young players</h2>
+<p>Kairos Sports is intended for players aged 13 and over. We do not knowingly collect personal
+information from children under 13. If you believe a child under 13 has created an account,
+contact us at the address below and we will delete it.</p>
+<p>If you are under 18, please get a parent or guardian's permission before creating an account
+or joining a team.</p>
+
+<h2>Retention and deletion</h2>
+<ul>
+  <li><strong>Delete your account</strong> in Settings → Delete Account. This removes your profile, friend code, and synced data from our servers, and erases app data on your device.</li>
+  <li><strong>Reset local data</strong> in Settings → Reset all app data, which clears device data without deleting your account.</li>
+  <li>Guest data expires automatically after seven days.</li>
+  <li>Challenges expire automatically. Team chat retains only the most recent 100 messages per group.</li>
+  <li>Deleting the app removes all locally stored data, including your videos.</li>
+</ul>
+
+<h2>Security</h2>
+<p>Traffic to our backend uses HTTPS. Your session token is stored in the iOS Keychain. Requests
+are attested with Apple's App Attest to reduce abuse. No system is perfectly secure, and we
+cannot guarantee absolute security.</p>
+
+<h2>Your rights</h2>
+<p>Depending on where you live, you may have the right to access, correct, export, or delete your
+personal data, and to object to certain processing. The in-app delete function covers deletion.
+For anything else, contact us and we will respond.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes materially, we will update the effective date above and note the change
+in the app's release notes.</p>
+
+<h2>Contact</h2>
+<p>Questions about privacy: <a href="mailto:rishaanmehta10@gmail.com">rishaanmehta10@gmail.com</a></p>
+
+<footer>
+Kairos Sports · <a href="./terms.html">Terms of Use</a> · <a href="./support.html">Support</a>
+</footer>
+
+</main>
+</body>
+</html>
